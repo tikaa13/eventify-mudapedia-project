@@ -149,4 +149,3 @@ prisma/
 
 - File `.env` dan `.env*.local` dikecualikan dari Git melalui `.gitignore`.
 - Tidak ada kredensial atau secret yang ditulis secara langsung (*hardcode*) di dalam kode sumber.
-- Pastikan saat deploy (misalnya ke Vercel), seluruh variabel pada `.env.example` ditambahkan melalui pengaturan **Environment Variables** platform hosting, dan URL callback Google OAuth (`https://<domain>/api/auth/callback/google`) didaftarkan di Google Cloud Console.
